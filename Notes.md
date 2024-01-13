@@ -1,7 +1,7 @@
 Class/Spec optimal colors for detection
 |Class   | Specialization | hex     | R | G | B |
 |--------|----------------|---------|---|---|---|
-|Paladin|Retribution|#78d37c|120|221|124|
+|Paladin|Retribution|#ff00ba|255|0|186|
 |Paladin|Holy|||||
 |Paladin|Protection|||||
 |Druid|Balance|#ff00ba|255|0|186|
