@@ -11,4 +11,6 @@ Class/Spec optimal colors for detection
 |Hunter|Beast Master|#8693ff|134|147|255|
 |Hunter|Marksmen|#8693ff|134|147|255|
 |Hunter|Survival|#8693ff|134|147|255|
-
+|Evoker|Augmentation|#51d361|81|221|97|
+|Evoker|Devastation|#51d361|81|221|97|
+|Evoker|Restoration|#51d361|81|221|97|
