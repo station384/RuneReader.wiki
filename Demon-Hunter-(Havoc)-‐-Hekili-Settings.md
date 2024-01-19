@@ -1,9 +1,9 @@
 # Demon Hunter Havoc Hekili ability settings
 
-### General
+## General
 * Change Spell Steal to none
 
-### Optional
+## Optional
 * Change Vengeful Retreat to _**disabled**_
 * Change Fel Rush to _**disabled**_
 > [!NOTE]
