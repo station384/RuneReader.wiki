@@ -1,7 +1,9 @@
 # Demon Hunter Havoc Hekili ability settings
 
 ## General
-* Change Spell Steal to none
+* Change _**Spell Steal**_ to _**none**_
+> [!NOTE]
+This is for convivence as generally Spell steal with its 7 second cooldown will always be up.  this should be changed back to interrupts again if there is a boss battle where you have to skip the first spell steal but activate the 2nd
 
 ## Optional
 * Change _**Vengeful Retreat**_ to _**disabled**_
