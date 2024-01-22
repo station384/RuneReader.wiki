@@ -16,5 +16,8 @@ Class/Spec optimal colors for detection
 |Evoker|Restoration|#51d361|81|221|97|
 |Warlock|Affliction|#0b8e05|11|142|5|
 |Warlock|Destruction|#ff00ba|255|0|186|
-|Warlock|Demonolgy|#ff00ba|255|0|186|
+|Warlock|Demonology|#ff00ba|255|0|186|
+|Rogue|Assassination|#ff00ba|255|0|186|
+|Rogue|Combat|#ff00ba|255|0|186|
+|Rogue|Subtly|#ff00ba|255|0|186|
 
