@@ -17,7 +17,7 @@ Class/Spec optimal colors for detection
 |Warlock|Affliction|#0b8e05|11|142|5|
 |Warlock|Destruction|#ff00ba|255|0|186|
 |Warlock|Demonology|#ff00ba|255|0|186|
-|Rogue|Assassination|#ff00ba|255|0|186|
-|Rogue|Combat|#ff00ba|255|0|186|
-|Rogue|Subtly|#ff00ba|255|0|186|
+|Rogue|Assassination|#2eff00|46|255|0|
+|Rogue|Combat|#2eff00|46|255|0|
+|Rogue|Subtly|#2eff00|46|255|0|
 
